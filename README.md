@@ -57,11 +57,7 @@
   />
 </p>
 <p align="center">
-  <a href="mailto:ayushaanand06@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="42"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ayush-anand-ab2106259/">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42"/>
-  </a>
+  <a href="mailto:ayushaanand06@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
+  <a href="www.linkedin.com/in/ayush-anand-ab2106259/"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
 </p>
 
