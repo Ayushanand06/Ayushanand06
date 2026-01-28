@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
   <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4C8EDA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Ayush+%F0%9F%91%8B;Full+Stack+Developer;Machine+Learning+Enthusiast;Always+Learning+%F0%9F%9A%80" 
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4C8EDA&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Ayush+here+%F0%9F%91%8B;Full+Stack+Developer;Machine+Learning+Enthusiast;Always+Learning+%F0%9F%9A%80" 
   />
 </p>
 
