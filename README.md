@@ -55,9 +55,13 @@
   <img 
     src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2000&pause=1000&color=ffffff&center=true&vCenter=true&width=380&lines=Let's+Connect+%F0%9F%91%8B" 
   />
-</p>
 <p align="center">
-  <a href="mailto:ayushaanand06@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
-  <a href="www.linkedin.com/in/ayush-anand-ab2106259/"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
+  <a href="mailto:ayushaanand06@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="42"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ayush-anand-ab2106259/">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42"/>
+  </a>
 </p>
+
 
