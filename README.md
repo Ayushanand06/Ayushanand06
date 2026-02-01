@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-🎓 Computer Science Student exploring Full Stack Development & ML - 💻 Building scalable web applications and intelligent systems - 🌱 Currently diving deep into Deep Learning projects- 🔭 Working on projects that solve real-world problems - ⚡ Fun fact: I debug with coffee and solve problems with curiosity
+🎓 Computer Science Student exploring Full Stack Development & ML - 💻 Building scalable web applications and intelligent systems - 🌱 Currently diving deep into Deep Learning projects- 🔭 Working on projects that solve real-world problems - ⚡ Fun fact: I debug with coffee and solve problems with curiosity (well I don't like coffee).
 </p>
 
 <!-- ================= GITHUB STATS ================= -->
