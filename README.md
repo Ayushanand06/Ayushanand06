@@ -37,12 +37,6 @@ ayush@dev:~$ echo $FUN_FACT
   <img src="./metrics/metrics.svg" width="100%" alt="GitHub metrics"/>
 </p>
 
-<!-- ================= LANGUAGES + STREAK ================= -->
-<p align="center">
-  <img src="./metrics/languages.svg" width="48%" alt="top languages"/>
-  <img src="https://streak-stats.demolab.com/?user=Ayushanand06&theme=dark&hide_border=true&background=00000000&ring=4c8eda&fire=4c8eda&currStreakLabel=4c8eda" width="48%" alt="streak stats"/>
-</p>
-
 <!-- ================= TECH STACK ================= -->
 <h3 align="center">🛠️ Tech Stack</h3>
 <p align="center">
